@@ -16,52 +16,37 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
-  koi-light:
+  koi:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
 
-      - uses: yalongwastaken/git-koi@v1
+      - name: Draw asagi koi (light theme)
+        uses: yalongwastaken/git-koi@v1
         with:
           body: asagi
           output-dir: koi
 
-      - name: Commit light koi
-        shell: bash
+      - name: Save light koi and clear action cache
         run: |
           mv koi/koi.gif koi/koi-light.gif
-          git add koi/koi-light.gif
-          git rm --ignore-unmatch -f koi/koi.gif
+          rm -rf /home/runner/work/_temp/git-koi
 
-          if git diff --cached --quiet; then
-            echo "Light koi unchanged; nothing to commit."
-            exit 0
-          fi
-
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit --quiet --message "koi: draw the day's koi"
-          git push --quiet
-
-  koi-dark:
-    runs-on: ubuntu-latest
-    needs: koi-light
-    steps:
-      - uses: actions/checkout@v4
-
-      - uses: yalongwastaken/git-koi@v1
+      - name: Draw white koi (dark theme)
+        uses: yalongwastaken/git-koi@v1
         with:
           body: white
           output-dir: koi
 
-      - name: Commit dark koi
+      - name: Commit both koi
         shell: bash
         run: |
           mv koi/koi.gif koi/koi-dark.gif
-          git add koi/koi-dark.gif
+          git add koi/koi-light.gif koi/koi-dark.gif
+          git rm --ignore-unmatch -f koi/koi.gif
 
           if git diff --cached --quiet; then
-            echo "Dark koi unchanged; nothing to commit."
+            echo "Koi unchanged; nothing to commit."
             exit 0
           fi
 

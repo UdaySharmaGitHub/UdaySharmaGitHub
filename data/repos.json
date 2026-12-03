@@ -1,5 +1,13 @@
 [
   {
+    "name": "GraphRAG-tutorials",
+    "display": "GraphRAG-tutor",
+    "description": "GraphRAG-tutorials",
+    "language": "Code",
+    "color": "#6e6e73",
+    "stars": 0
+  },
+  {
     "name": "UdaySharmaGitHub",
     "display": "UdaySharmaGitH",
     "description": "UdaySharmaGitHub",
@@ -14,13 +22,5 @@
     "language": "TypeScript",
     "color": "#2f55ff",
     "stars": 1
-  },
-  {
-    "name": "Rebuilding-Instagram-algorithm",
-    "display": "Rebuilding-Ins",
-    "description": "Rebuilding-Instagram-algorithm",
-    "language": "Code",
-    "color": "#6e6e73",
-    "stars": 0
   }
 ]

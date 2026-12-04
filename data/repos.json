@@ -1,18 +1,18 @@
 [
   {
-    "name": "GraphRAG-tutorials",
-    "display": "GraphRAG-tutor",
-    "description": "GraphRAG-tutorials",
-    "language": "Code",
-    "color": "#6e6e73",
-    "stars": 0
-  },
-  {
     "name": "UdaySharmaGitHub",
     "display": "UdaySharmaGitH",
     "description": "UdaySharmaGitHub",
     "language": "Python",
     "color": "#2f55ff",
+    "stars": 0
+  },
+  {
+    "name": "GraphRAG-tutorials",
+    "display": "GraphRAG-tutor",
+    "description": "GraphRAG-tutorials",
+    "language": "Code",
+    "color": "#6e6e73",
     "stars": 0
   },
   {

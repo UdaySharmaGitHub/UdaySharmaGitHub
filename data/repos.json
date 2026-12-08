@@ -8,19 +8,19 @@
     "stars": 0
   },
   {
-    "name": "GraphRAG-tutorials",
-    "display": "GraphRAG-tutor",
-    "description": "GraphRAG-tutorials",
-    "language": "Code",
-    "color": "#6e6e73",
-    "stars": 0
-  },
-  {
     "name": "CLIC-Agentic-CLI-like-Code-Claude",
     "display": "CLIC-Agentic-C",
     "description": "CLIC (Agentic CLI like ClaudeCode) \u2014 Command Line Intelligence Companion ",
     "language": "TypeScript",
     "color": "#2f55ff",
     "stars": 1
+  },
+  {
+    "name": "GraphRAG-tutorials",
+    "display": "GraphRAG-tutor",
+    "description": "GraphRAG-tutorials",
+    "language": "Code",
+    "color": "#6e6e73",
+    "stars": 0
   }
 ]

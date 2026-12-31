@@ -1,5 +1,13 @@
 [
   {
+    "name": "ChessCipher",
+    "display": "ChessCipher",
+    "description": "ChessCipher",
+    "language": "Code",
+    "color": "#6e6e73",
+    "stars": 0
+  },
+  {
     "name": "UdaySharmaGitHub",
     "display": "UdaySharmaGitH",
     "description": "UdaySharmaGitHub",
@@ -13,14 +21,6 @@
     "description": "Solved DSA Problems \ud83d\udcaf of Geeks for Geeks and POTDs \ud83d\udd25\ud83d\udd25",
     "language": "C++",
     "color": "#ef3b2d",
-    "stars": 1
-  },
-  {
-    "name": "CLIC-Agentic-CLI-like-Code-Claude",
-    "display": "CLIC-Agentic-C",
-    "description": "CLIC (Agentic CLI like ClaudeCode) \u2014 Command Line Intelligence Companion ",
-    "language": "TypeScript",
-    "color": "#2f55ff",
     "stars": 1
   }
 ]

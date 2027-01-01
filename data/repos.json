@@ -2,10 +2,10 @@
   {
     "name": "ChessCipher",
     "display": "ChessCipher",
-    "description": "ChessCipher",
-    "language": "Code",
-    "color": "#6e6e73",
-    "stars": 0
+    "description": "Hide text in legal chess games and recover it from the moves alone. Each move...",
+    "language": "TypeScript",
+    "color": "#2f55ff",
+    "stars": 1
   },
   {
     "name": "UdaySharmaGitHub",
